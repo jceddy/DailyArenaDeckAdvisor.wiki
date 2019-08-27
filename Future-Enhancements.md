@@ -1,4 +1,3 @@
-### Future Enhancements
 Here’s an update of the list of work planned for future development:
 
 _**Github/Patreon**_ – More updates to the Github and Patreon pages to add functionality.
