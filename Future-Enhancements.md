@@ -1,7 +1,8 @@
 Here’s an update of the list of work planned for future development:
 
 _**Github/Patreon**_ – More updates to the Github and Patreon pages to add functionality.
-Optimization/Performance – More changes of this nature are in the pipeline.
+
+_**Optimization/Performance**_ – More changes of this nature are in the pipeline.
 
 _**Code Signing**_ – I’d like to purchase a Code Signing Certificate and start signing the application’s executables with it so that Windows Defender/SmartScreen trust will start building up and we can get rid of the nag screens. Unfortunately the cheapest route to doing this costs around $100 a year, so that’s where I hope Patreon might help.
 
