@@ -1,4 +1,4 @@
-Welcome to the DailyArenaDeckAdvisor wiki!
+## Welcome to the DailyArenaDeckAdvisor wiki!
 
 Please note that the wiki is a work in progress
 
