@@ -1,3 +1,3 @@
 [Home](https://github.com/jceddy/DailyArenaDeckAdvisor/wiki)
-Downloads
+[Downloads](https://github.com/jceddy/DailyArenaDeckAdvisor/wiki/Download-Links)
 Manual
