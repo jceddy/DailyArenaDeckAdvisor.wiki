@@ -4,3 +4,4 @@
 
 Release Notes
 * [v1.0.2.6](https://github.com/jceddy/DailyArenaDeckAdvisor/wiki/v1.0.2.6)
+* [v1.0.2.1](https://github.com/jceddy/DailyArenaDeckAdvisor/wiki/v1.0.2.1)
