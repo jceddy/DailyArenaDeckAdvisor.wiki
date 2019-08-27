@@ -6,3 +6,6 @@ Release Notes
 * [v1.0.2.6](https://github.com/jceddy/DailyArenaDeckAdvisor/wiki/v1.0.2.6)
 * [v1.0.2.1](https://github.com/jceddy/DailyArenaDeckAdvisor/wiki/v1.0.2.1)
 * [v1.0.1.1](https://github.com/jceddy/DailyArenaDeckAdvisor/wiki/v1.0.1.1)
+
+Developer Pages
+* [Getting Started](https://github.com/jceddy/DailyArenaDeckAdvisor/wiki/Getting-Started---Developing-DADA)
