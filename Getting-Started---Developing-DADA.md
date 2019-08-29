@@ -1,1 +1,43 @@
-Coming soon...
+More text coming soon...here are some screenshots:
+
+**Download VS 2017 Community Edition**
+![Download VS 2017 Community Edition](https://www.dailyarena.net/wp-content/uploads/2019/08/01_download_vs_2017_community.png)
+
+**Install VS 2017 Community Edition**
+![Install VS 2017 Community Edition](https://www.dailyarena.net/wp-content/uploads/2019/08/02_install_vs_2017_community.png)
+
+**Select Components**
+![Select Components](https://www.dailyarena.net/wp-content/uploads/2019/08/03_select_components.png)
+
+**Clone the Github Repo**
+![Clone the Github Repo](https://www.dailyarena.net/wp-content/uploads/2019/08/04_clone_github_repo.png)
+
+**Install Wix Extension for VS 2017**
+![Install Wix Extension for VS 2017](https://www.dailyarena.net/wp-content/uploads/2019/08/05_intall_wix_extension.png)
+
+**Install Wix Toolset**
+![Install Wix Toolset](https://www.dailyarena.net/wp-content/uploads/2019/08/06_install_wix_toolset.png)
+
+**Test Build**
+![Test Build](https://www.dailyarena.net/wp-content/uploads/2019/08/07_test_build.png)
+
+**Build Output**
+![Build Output](https://www.dailyarena.net/wp-content/uploads/2019/08/08_build_output.png)
+
+**Sync with Github**
+![Sync with Github](https://www.dailyarena.net/wp-content/uploads/2019/08/09_sync_with_github.png)
+
+**Commit Change**
+![Commit Change](https://www.dailyarena.net/wp-content/uploads/2019/08/10_commit_change.png)
+
+**Add Comment and Commit All**
+![Add Comment and Commit All](https://www.dailyarena.net/wp-content/uploads/2019/08/11_add_comment_commit_all.png)
+
+**Sync Changes**
+![Sync Changes](https://www.dailyarena.net/wp-content/uploads/2019/08/12_sync_changes.png)
+
+**Push Commit**
+![Push Commit](https://www.dailyarena.net/wp-content/uploads/2019/08/13_push_commit.png)
+
+**Commit Pushed**
+![Commit Pushed](https://www.dailyarena.net/wp-content/uploads/2019/08/14_commit_pushed.png)
