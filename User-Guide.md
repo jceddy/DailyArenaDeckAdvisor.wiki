@@ -118,16 +118,18 @@ To work around this issue, you need to open or create a file named **DailyArenaD
 
 When in doubt, make the file look like this:
 
-`<?xml version="1.0" encoding="utf-8" ?>`
-`<configuration>`
-	`<startup>`
-		`<supportedRuntime version="v4.0" sku=".NETFramework,Version=v4.6.1" />`
-	`</startup>`
+`
+<?xml version="1.0" encoding="utf-8" ?>
+<configuration>
+	<startup>
+		<supportedRuntime version="v4.0" sku=".NETFramework,Version=v4.6.1" />
+	</startup>
 
-	`<appSettings>`
-		`<add key="BitmapScalingMode" value="Linear" />`
-	`</appSettings>`
-`</configuration>`
+	<appSettings>
+		<add key="BitmapScalingMode" value="Linear" />
+	</appSettings>
+</configuration>
+`
 
 ![App Config](https://www.dailyarena.net/wp-content/uploads/2019/09/userdoc_11.png)
 
