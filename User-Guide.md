@@ -2,7 +2,7 @@
 
 **Daily Arena Deck Advisor** is a companion tool for _Magic Arena_ that suggests decks to build using cards from your collection, in addition to suggesting cards from your collection that can substitute in top decks for cards you do not currently own.
 
-It currently supports multiple formats, including _Standard_, _Arena Standard_, _and Brawl_.
+It currently supports multiple formats, including _Standard_ (best-of-three, or "Traditional"), _Arena Standard_ (best-of-one), _and Brawl_.
 
 # How do you use it?
 
@@ -24,3 +24,10 @@ In order to get the necessary details in the _Arena_ real-time log file, you nee
 
 The best practice is to log into _Arena_ and do this first any time you want to fire up **Daily Arena Deck Advisor**.
 
+## Run Daily Arena Deck Advisor
+
+After enabling detailed logging, restarting _Arena_, and opening the Collection view, you are ready to run **Daily Arena Deck Advisor** using the icon or Start menu item created by the installer.
+
+When the program starts up, it will check for updates and automatically install any updates it finds, then it will load the card database and the player inventory, crunch through some data, and present a "Meta Report" for whatever format was last selected (Standard, by default).
+
+![Main Screen](https://www.dailyarena.net/wp-content/uploads/2019/09/userdoc_01.png)
