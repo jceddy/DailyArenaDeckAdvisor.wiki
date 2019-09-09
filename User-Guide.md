@@ -108,7 +108,26 @@ If this is section does not appear anywhere in the log file, open Arena, verify 
 ![MTGA Log](https://www.dailyarena.net/wp-content/uploads/2019/09/userdoc_09.png)
 ![Arena Log](https://www.dailyarena.net/wp-content/uploads/2019/09/userdoc_10.png)
 
-*** Video Card/Driver Issue
+### Video Card/Driver Issue
 
 Another issue that has come up fairly commonly is a problem with the machine's video card/driver that causes the graphics thread to crash when attempting to resize an image using high-quality bitmap scaling.
+
+To work around this issue, you need to open or create a file named **DailyArenaDeckAdvisor.exe.config** in **Daily Arena Deck Advisor**'s installation folder (usually C:\Program Files\DailyArena\DailyArenaDeckAdvisor). And change the **BitmapScalingMode** setting to _Linear_.
+
+**Note**: You will need a text editor running in Administrator mode in order to modify this file. If you can't, you might have to copy the modified file from a different file.
+
+When in doubt, make the file look like this:
+
+`<?xml version="1.0" encoding="utf-8" ?>`
+`<configuration>`
+	`<startup>`
+		`<supportedRuntime version="v4.0" sku=".NETFramework,Version=v4.6.1" />`
+	`</startup>`
+
+	`<appSettings>`
+		`<add key="BitmapScalingMode" value="Linear" />`
+	`</appSettings>`
+`</configuration>`
+
+![App Config](https://www.dailyarena.net/wp-content/uploads/2019/09/userdoc_11.png)
 
