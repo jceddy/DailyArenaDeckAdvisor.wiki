@@ -84,3 +84,12 @@ At the upper-right side of the application GUI, there is a small collection of f
 ![Filters/Refresh](https://www.dailyarena.net/wp-content/uploads/2019/09/userdoc_07.png)
 
 # Troubleshooting
+
+## Log Files
+
+**Daily Arena Deck Advisor** keeps a small number of log files, usually located at C:\Users\\{Your User}\AppData\LocalLow\DailyArena\DailyArenaDeckAdvisor\logs _(your drive letter may be different)_.
+
+![Log Files](https://www.dailyarena.net/wp-content/uploads/2019/09/userdoc_08.png)
+
+If you find that the application crashes or hangs, and you've verified that your issue isn't one of the common issues listed below, your best chance of getting your problem solved will be to create an issue at the [issues section of the Daily Arena Deck Advisor Github page](https://github.com/jceddy/DailyArenaDeckAdvisor/issues) describing the issue you are having with as much detail as possible, and attaching, embedding, or linking to the latest two or three log files from this folder.
+
