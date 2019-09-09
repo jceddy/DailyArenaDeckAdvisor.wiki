@@ -45,4 +45,18 @@ The **Meta Report** shows a few pieces of information:
 * **Next Booster Set to Purchase** - This is the set that opening a booster of will give you the most "bang for your buck" when it comes to potentially opening cards you need to build top _meta_ decks.
 * **Top Decks to Build for Meta** - The top decks (up to 10) that building toward will incidentally unlock cards played across multiple decks. Clicking on one of these links will open the tab for the detailed view for that deck. These suggestions give you deck-building goals that coincide with an overall goal of "building toward the meta".
 
+## Deck Details
+
+The main display shows a list of tabs on the left side with deck names in them. These comprise a list of the top _meta_ decks of the selected format, sorted first by the decks popularity/win record, then by the expected number of boosters you would need to open to collect the cards needed for the deck (after spending wildcards to craft the deck), then finally by the expected number of boosters you would need to open to collect the cards for the deck without spending any wildcards.
+
+On the deck tabs, decks that you already own all of the cards for will show up as **_italic bold green_**, and decks that you could craft simply by spending wildcards will show up as **bold blue**.
+
+Clicking on a deck name link in the **Meta Report**, or clicking on a deck name tab on the left side of the application, will open up the **Deck Details** view for the selected deck.
+
+![Deck Details](https://www.dailyarena.net/wp-content/uploads/2019/09/userdoc_04.png)
+
+Here are the fields shown in the **Deck Details** view:
+
+*
+
 # Troubleshooting
