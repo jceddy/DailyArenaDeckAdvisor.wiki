@@ -93,3 +93,10 @@ At the upper-right side of the application GUI, there is a small collection of f
 
 If you find that the application crashes or hangs, and you've verified that your issue isn't one of the common issues listed below, your best chance of getting your problem solved will be to create an issue at the [issues section of the Daily Arena Deck Advisor Github page](https://github.com/jceddy/DailyArenaDeckAdvisor/issues) describing the issue you are having with as much detail as possible, and attaching, embedding, or linking to the latest two or three log files from this folder.
 
+## Common Issues
+
+There are two common issues that users have. Both of these manifest at first as Daily Arena Deck Advisor "hanging" at the **Computing deck suggestions...** step. For the first one, if you attempt to interact with the application at all once it's stuck, it will crash. For the other, you will either get a popup showing exception information, or it will just hang indefinitely, but allow you to interact with the application window otherwise. Both of these, along with workarounds, are described below.
+
+### No Player Inventory Information
+
+
