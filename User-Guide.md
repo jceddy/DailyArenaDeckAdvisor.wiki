@@ -20,7 +20,7 @@ After enabling the Detailed Logs setting, restart _Arena_ for it to take effect.
 
 In order to get the necessary details in the _Arena_ real-time log file, you need to browse to the Collection screen (under Decks).
 
-![Collection Screen](https://www.dailyarena.net/wp-content/uploads/2019/08/ss_03.png)
+![Collection Screen](https://www.dailyarena.net/wp-content/uploads/2019/09/userdoc_02.png)
 
 The best practice is to log into _Arena_ and do this first any time you want to fire up **Daily Arena Deck Advisor**.
 
