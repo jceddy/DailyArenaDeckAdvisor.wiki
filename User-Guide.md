@@ -99,4 +99,11 @@ There are two common issues that users have. Both of these manifest at first as 
 
 ### No Player Inventory Information
 
+The most common issue reported by far turns out to be due to no player inventory information being found in the _Arena_ real-time log file.
 
+You can verify whether this is your issue by opening the **output_log.txt** that _Arena_ creates at C:\Users\\{Your User}\AppData\LocalLow\Wizards of the Coast\MTGA, and searching for the string "PlayerInventory.GetPlayerCardsV3". If your inventory details have been successfully written to the log, you will see this string followed by a list of key/value pairs matching _Arena_ card Ids to quantities in your inventory.
+
+If this is section does not appear anywhere in the log file, open Arena, verify that the “Detailed Logs(Plugin Support)” setting is checked. Re-start _Arena_ if it wasn't, then open your Collection display. Hopefully that will fix your issue. If it doesn't, then check the next common issue below, and/or create a new issue at the [issues section of the Daily Arena Deck Advisor Github page](https://github.com/jceddy/DailyArenaDeckAdvisor/issues).
+
+![MTGA Log](https://www.dailyarena.net/wp-content/uploads/2019/09/userdoc_09.png)
+![Arena Log](https://www.dailyarena.net/wp-content/uploads/2019/09/userdoc_10.png)
