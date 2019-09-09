@@ -55,8 +55,8 @@ Clicking on a deck name link in the **Meta Report**, or clicking on a deck name 
 
 ![Deck Details](https://www.dailyarena.net/wp-content/uploads/2019/09/userdoc_04.png)
 
-Here are the fields shown in the **Deck Details** view:
+Here are the sections shown in the **Deck Details** view:
 
-*
+* **Main Deck** - 
 
 # Troubleshooting
