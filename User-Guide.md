@@ -1,0 +1,13 @@
+# What is Daily Arena Deck Advisor, and what does it do?
+
+**Daily Arena Deck Advisor** is a companion tool for _Magic Arena_ that suggests decks to build using cards from your collection, in addition to suggesting cards from your collection that can substitute in top decks for cards you do not currently own.
+
+It currently supports multiple formats, including _Standard_, _Arena Standard_, _and Brawl_.
+
+# How do you use it?
+
+## Enable detailed logging in _Arena_
+
+**Daily Arena Deck Advisor**, like other _Arena_ trackers and plugins, relies in details about the player's inventory being written to _Arena_'s real-time log files. An _Arena_ update on 2019-09-04 turned off the detailed logging by default, so the first requirement for using **Daily Arena Deck Advisor** is to turn detailed logging on.
+
+To do that, 
