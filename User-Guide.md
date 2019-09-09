@@ -67,4 +67,10 @@ Here are the sections shown in the **Deck Details** view:
 * **Suggested Replacements** - Suggestions that the application came up with to replace cards for the deck that you don't own with ones that you do own. This is in the format _3x Fry => Scorchmark_, which means the application suggests you replace 3 copies of the card * **Fry** with the card **Scorchmark**. Cards from the main deck and sideboard are shown together here (but ordered such that main deck cards are shown first in the list). If the application is not able to find a suitable suggestion, it will not make one, so it's possible that a deck can have "missing" cards with no suggested replacements. If you already own all of the cards for the deck, this section will be hidden.
 * **Export w/Replacements** - This button copies the selected deck with all suggested card replacements to your clipboard in _Arena_ deck format so you can easily import it to _Arena_. If you already own all of the cards for the deck, this button will be hidden. Note that if some "missing" cards do not have replacements, it's possible for this button to export a partial (and likely not legal/playable) deck list.
 
+## Settings
+
+The **Settings** (cog) button opens a dialog window where you can change the font size used in the application GUI. It also contains buttons that link out to various pages on the project Github site, and to the Daily Arena Patreon site.
+
+![Settings](https://www.dailyarena.net/wp-content/uploads/2019/09/userdoc_06.png)
+
 # Troubleshooting
