@@ -57,6 +57,7 @@ Clicking on a deck name link in the **Meta Report**, or clicking on a deck name 
 
 Here are the sections shown in the **Deck Details** view:
 
-* **Main Deck** - 
+* **Main Deck** - The **Main Deck** list for the deck. Cards that you own are shown in _**bold italic green**_, and cards that you don't own are shown in **bold underlined red**. The same statistics as are shown on the **Meta Report** are shown here for each card (in parentheses, the percentage of _meta_ decks that play the card, and the average number of copies of the card played across those decks). The "Nx" before the card shows how many of the copies of the card are required for the deck that you own (in the case of green) or would need to collect/craft (in the case of red).
+
 
 # Troubleshooting
