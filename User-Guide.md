@@ -107,3 +107,8 @@ If this is section does not appear anywhere in the log file, open Arena, verify 
 
 ![MTGA Log](https://www.dailyarena.net/wp-content/uploads/2019/09/userdoc_09.png)
 ![Arena Log](https://www.dailyarena.net/wp-content/uploads/2019/09/userdoc_10.png)
+
+*** Video Card/Driver Issue
+
+Another issue that has come up fairly commonly is a problem with the machine's video card/driver that causes the graphics thread to crash when attempting to resize an image using high-quality bitmap scaling.
+
