@@ -31,3 +31,7 @@ After enabling detailed logging, restarting _Arena_, and opening the Collection 
 When the program starts up, it will check for updates and automatically install any updates it finds, then it will load the card database and the player inventory, crunch through some data, and present a "Meta Report" for whatever format was last selected (Standard, by default).
 
 ![Main Screen](https://www.dailyarena.net/wp-content/uploads/2019/09/userdoc_01.png)
+
+# Displays and Features
+
+# Troubleshooting
