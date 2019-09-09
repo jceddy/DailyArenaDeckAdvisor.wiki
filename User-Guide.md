@@ -10,4 +10,9 @@ It currently supports multiple formats, including _Standard_, _Arena Standard_, 
 
 **Daily Arena Deck Advisor**, like other _Arena_ trackers and plugins, relies in details about the player's inventory being written to _Arena_'s real-time log files. An _Arena_ update on 2019-09-04 turned off the detailed logging by default, so the first requirement for using **Daily Arena Deck Advisor** is to turn detailed logging on.
 
-To do that, 
+To do that, you need to go to Settings->View Account and check “Detailed Logs(Plugin Support)”.
+
+![Arena Detailed Log Setting](https://www.dailyarena.net/wp-content/uploads/2019/09/advisor_13.png)
+
+After enabling the Detailed Logs setting, restart _Arena_ for it to take effect.
+
