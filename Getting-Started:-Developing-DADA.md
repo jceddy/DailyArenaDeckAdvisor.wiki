@@ -15,7 +15,9 @@ The next step of installing _VS 2017_ is to select the components you want to in
 
 ![Select Components](https://www.dailyarena.net/wp-content/uploads/2019/08/03_select_components.png)
 
-**Clone the Github Repo**  
+## Clone the Github Repo
+Now that you have _Visual Studio 2017_ installed, it's time to create a local clone of the **Daily Arena Deck Advisor** repository on Github. To do that, select the _Team Explorer_ tab on the right-most pane in _Visual Studio_, select _Clone_ under _Local Git Repositiories_, enter the address of the **DADA** Github repository (https://github.com/jceddy/DailyArenaDeckAdvisor), select a location on your machine where you want to keep the local copy of the repository, and click **Clone**.
+  
 ![Clone the Github Repo](https://www.dailyarena.net/wp-content/uploads/2019/08/04_clone_github_repo.png)
 
 **Install Wix Extension for VS 2017**  
