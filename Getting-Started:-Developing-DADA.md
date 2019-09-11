@@ -20,10 +20,14 @@ Now that you have _Visual Studio 2017_ installed, it's time to create a local cl
   
 ![Clone the Github Repo](https://www.dailyarena.net/wp-content/uploads/2019/08/04_clone_github_repo.png)
 
-**Install Wix Extension for VS 2017**  
+## Install Wix Extension for VS 2017
+**Daily Arena Deck Advisor** uses a tool called _Wix_ to create and manage the installer program. In order to use this, you first need to install the **Wix Extension for VS 2017**, which you can download from https://marketplace.visualstudio.com/items?itemName=WixToolset.WixToolsetVisualStudio2017Extension.
+
 ![Install Wix Extension for VS 2017](https://www.dailyarena.net/wp-content/uploads/2019/08/05_intall_wix_extension.png)
 
-**Install Wix Toolset**  
+## Install Wix Toolset
+You will also need to install the **Wix Toolset**, which you can download here: https://wixtoolset.org/releases/
+
 ![Install Wix Toolset](https://www.dailyarena.net/wp-content/uploads/2019/08/06_install_wix_toolset.png)
 
 **Test Build**  
