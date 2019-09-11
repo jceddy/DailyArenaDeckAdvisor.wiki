@@ -11,6 +11,8 @@ Then let the installer do its thing...
 ![Install VS 2017 Community Edition](https://www.dailyarena.net/wp-content/uploads/2019/08/02_install_vs_2017_community.png)
 
 **Select Components**  
+The next step of installing _VS 2017_ is to select the components you want to install. You can choose anything you think you might like to mess with in the future here, but for **Daily Arena Deck Advisor** development, the main thing is to select **.NET Desktop Development**, and all of the **.NET Framework Development Tools** options.
+
 ![Select Components](https://www.dailyarena.net/wp-content/uploads/2019/08/03_select_components.png)
 
 **Clone the Github Repo**  
