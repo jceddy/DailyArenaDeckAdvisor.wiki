@@ -30,26 +30,42 @@ You will also need to install the **Wix Toolset**, which you can download here: 
 
 ![Install Wix Toolset](https://www.dailyarena.net/wp-content/uploads/2019/08/06_install_wix_toolset.png)
 
-**Test Build**  
+## Test Build
+Now that you've installed all of the required tools, open the **Daily Arena Deck Advisor** solution in _VS 2017_ and do a test build by selecting _Build_->_Build Solution_.
+
 ![Test Build](https://www.dailyarena.net/wp-content/uploads/2019/08/07_test_build.png)
 
-**Build Output**  
+## Build Output
+Information about the status of the build will be output to the _Output_ pane. The **Daily Arena Deck Advisor** contains four projects (the installer, the launcher, the updater, and the actual application), so you should see four projects successfully built in the output.
+
 ![Build Output](https://www.dailyarena.net/wp-content/uploads/2019/08/08_build_output.png)
 
-**Sync with Github**  
+## Sync with Github
+At any time, you should be able to sync your local repository with the main repository on Github by selecting _Sync_ under _Synchronization_ in the _Team Explorer_ pane.
+
 ![Sync with Github](https://www.dailyarena.net/wp-content/uploads/2019/08/09_sync_with_github.png)
 
-**Commit Change**  
+## Commit Change
+After changing one or more files in the **Daily Arena Deck Advisor** solution, you can commit the change to your local repository by right-clicking on any of the modified files in the _Solution Explorer_, and selecting _Commit_.
+
 ![Commit Change](https://www.dailyarena.net/wp-content/uploads/2019/08/10_commit_change.png)
 
-**Add Comment and Commit All**  
+## Add Comment and Commit All
+Selecting _Commit_ in the _Solution Explorer_, will bring you to a _Changes_ pane, where you can commit them by selecting _Commit All_ after providing a comment describing the changes being committed.
+
 ![Add Comment and Commit All](https://www.dailyarena.net/wp-content/uploads/2019/08/11_add_comment_commit_all.png)
 
-**Sync Changes**  
+## Sync Changes
+Once your changes are committed locally, click the _Sync_ link to push them up to the main repository on Github.
+
 ![Sync Changes](https://www.dailyarena.net/wp-content/uploads/2019/08/12_sync_changes.png)
 
-**Push Commit**  
+## Push Commit
+The _Synchronization_ panel shows all local changes that you have not yet pushed to the repository on Github, as well as any changes that have been merged into the Github repository since the last time you synchronized with it. You can pull new changes to your local repository by clicking the _Pull_ link under _Incoming Commits_, and you can push your changes to the remote Github repository by clicking the _Push_ link under _Outgoing Commits_.
+
 ![Push Commit](https://www.dailyarena.net/wp-content/uploads/2019/08/13_push_commit.png)
 
-**Commit Pushed**  
+## Commit Pushed
+After pushing changes you can verify they were pushed correctly by opening/refreshing the main repository page on Github.
+
 ![Commit Pushed](https://www.dailyarena.net/wp-content/uploads/2019/08/14_commit_pushed.png)
