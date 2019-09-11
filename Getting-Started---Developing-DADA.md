@@ -6,6 +6,8 @@ You can get _VS 2017 Community Edition_ by first creating a _Visual Studio Dev E
 ![Download VS 2017 Community Edition](https://www.dailyarena.net/wp-content/uploads/2019/08/01_download_vs_2017_community.png)
 
 **Install VS 2017 Community Edition**  
+Then let the installer do its thing...
+
 ![Install VS 2017 Community Edition](https://www.dailyarena.net/wp-content/uploads/2019/08/02_install_vs_2017_community.png)
 
 **Select Components**  
