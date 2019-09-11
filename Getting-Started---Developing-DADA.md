@@ -1,6 +1,8 @@
-More text coming soon...here are some screenshots:
+In order to develop for **Daily Arena Deck Advisor**, you will need access to Visual Studio 2017, as well as some other software and plugins. The good news is that everything you need is available free of charge (as long as you are an indie developer)!
 
 **Download VS 2017 Community Edition**  
+You can get _VS 2017 Community Edition_ by first creating a _Visual Studio Dev Essentials_ account at https://visualstudio.microsoft.com/dev-essentials/, opening the **Downloads** tab, selecting **Visual Studio 2017**, and then selecting **Visual Studio Community 2017 (version 15.9)**.
+
 ![Download VS 2017 Community Edition](https://www.dailyarena.net/wp-content/uploads/2019/08/01_download_vs_2017_community.png)
 
 **Install VS 2017 Community Edition**  
