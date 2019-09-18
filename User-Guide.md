@@ -132,3 +132,8 @@ When in doubt, make the file look like this:
 
 ![App Config](https://www.dailyarena.net/wp-content/uploads/2019/09/userdoc_11.png)
 
+### None of the Above
+
+If the above workarounds don't solve your issue, you can try to get a "clean slate" by manually deleting the application's cache files to force it to download everthing and re-build the cache from scratch. To do this, delete all of the JSON files from the C:\Users\\{Your User}\AppData\LocalLow\DailyArena\DailyArenaDeckAdvisor directory, and then re-run the application.
+
+![Clear Cache](https://www.dailyarena.net/wp-content/uploads/2019/09/userdoc_12.png)
