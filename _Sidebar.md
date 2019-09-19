@@ -5,6 +5,7 @@ User Guide
 * [User Guide](https://github.com/jceddy/DailyArenaDeckAdvisor/wiki/User-Guide)
 
 Release Notes
+* [v1.0.3.2](https://github.com/jceddy/DailyArenaDeckAdvisor/wiki/v1.0.3.2)
 * [v1.0.3.1](https://github.com/jceddy/DailyArenaDeckAdvisor/wiki/v1.0.3.1)
 * [v1.0.2.9](https://github.com/jceddy/DailyArenaDeckAdvisor/wiki/v1.0.2.9)
 * [v1.0.2.6](https://github.com/jceddy/DailyArenaDeckAdvisor/wiki/v1.0.2.6)
