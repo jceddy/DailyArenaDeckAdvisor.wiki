@@ -2,7 +2,7 @@
 
 **Daily Arena Deck Advisor** is a companion tool for _Magic Arena_ that suggests decks to build using cards from your collection, in addition to suggesting cards from your collection that can substitute in top decks for cards you do not currently own.
 
-It currently supports multiple formats, including _Standard_ (best-of-three, or "Traditional"), _Arena Standard_ (best-of-one), _and Brawl_.
+It currently supports multiple formats, including _Standard_ (best-of-three, or "Traditional"), _Arena Standard_ (best-of-one), and _Brawl_.
 
 # How do you use it?
 
