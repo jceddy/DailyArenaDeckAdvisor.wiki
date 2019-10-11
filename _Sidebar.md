@@ -16,3 +16,6 @@ Release Notes
 
 Developer Pages
 * [Getting Started](https://github.com/jceddy/DailyArenaDeckAdvisor/wiki/Getting-Started---Developing-DADA)
+
+Credits
+* [Credits](https://github.com/jceddy/DailyArenaDeckAdvisor/wiki/Credits)
