@@ -2,7 +2,7 @@
 
 **Daily Arena Deck Advisor** is a companion tool for _Magic Arena_ that suggests decks to build using cards from your collection, in addition to suggesting cards from your collection that can substitute in top decks for cards you do not currently own.
 
-It currently supports multiple formats, including _Standard_ (best-of-three, or "Traditional"), _Arena Standard_ (best-of-one), and _Brawl_.
+It currently supports multiple formats, including _Standard_ (best-of-three, or "Traditional"), _Arena Standard_ (best-of-one), _Brawl_, and _Historic_ (Bo1 and Bo3).
 
 # How do you use it?
 
@@ -84,6 +84,16 @@ At the upper-right side of the application GUI, there is a small collection of f
 * **Refresh** - There are two refresh buttons. The first one updates the player inventory information from the _Arena_ real-time log file, then re-computes and re-loads the results. The second one (with the exclamation point) re-loads card database and deck archetype information from the server, then updates the player inventory information from the _Arena_ real-time log file, then re-computes and re-loads the results (it basically simulates exiting and re-running the application).
 
 ![Filters/Refresh](https://www.dailyarena.net/wp-content/uploads/2019/09/userdoc_07.png)
+
+## Localization
+
+Localization support has been added in the main application (there is still work to be done for the installer/updater/launcher), as well as translations for Russian.
+
+If your system culture is set to ru-RU, you should get the changes automatically after the 1.0.4.0 update. You can also override the system culture by setting the UICulture key in DailyArenaDeckAdvisor.exe.config, in the application's install folder (currently "en" and "ru-RU" are supported).
+
+![Config File](https://www.dailyarena.net/wp-content/uploads/2019/10/advisor_20.png)
+
+![Russian Localization](https://mtgazone.com/wp-content/uploads/2019/10/mtgazone_04.png)
 
 # Troubleshooting
 
