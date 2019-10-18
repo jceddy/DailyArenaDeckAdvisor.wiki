@@ -81,9 +81,18 @@ At the upper-right side of the application GUI, there is a small collection of f
 
 * **Format** - Use this drop-down to select which format to view. The available formats are _Standard_ ("Traditional" best-of-three), _Arena Standard_ (best-of-one), and _Brawl_.
 * **Rotation** - This toggle has two modes: _Rotation Agnostic_ (default) and _Rotation Proof_. If _Rotation Agnostic_ is selected, the application will show all decks for the format, and show all cards from the player inventory. If _Rotation Proof_ is selected, the application will only show decks that do not contain cards that will rotate out of _Standard_ within the next 80 days, and will ignore cards in your collection that will rotate out of _Standard_ within that time frame, as well.
+* **Filters** - The Filters button brings up a dialog containing deck filtering options.
+  * Hide decks from my collection
+  * Hide decks I don’t have wildcards to complete
+  * Hide decks I don’t have cards to complete
+  * Hide decks with incomplete replacement suggestions
+  * Hide decks with more than **_N_ Mythic Rare** cards
+  * Hide decks with more than **_N_ Rare** cards
+  * Hide decks with more than **_N_ Uncommon** cards
+  * Hide decks with more than **_N_ Common** cards
 * **Refresh** - There are two refresh buttons. The first one updates the player inventory information from the _Arena_ real-time log file, then re-computes and re-loads the results. The second one (with the exclamation point) re-loads card database and deck archetype information from the server, then updates the player inventory information from the _Arena_ real-time log file, then re-computes and re-loads the results (it basically simulates exiting and re-running the application).
 
-![Filters/Refresh](https://www.dailyarena.net/wp-content/uploads/2019/09/userdoc_07.png)
+![Filters/Refresh](https://www.dailyarena.net/wp-content/uploads/2019/10/advisor_22.png)
 
 ## Localization
 
