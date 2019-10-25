@@ -90,7 +90,7 @@ At the upper-right side of the application GUI, there is a small collection of f
   * Hide decks with more than **_N_ Rare** cards
   * Hide decks with more than **_N_ Uncommon** cards
   * Hide decks with more than **_N_ Common** cards  
-![Filters/Refresh](https://www.dailyarena.net/wp-content/uploads/2019/10/advisor_22.png)
+![Filters](https://www.dailyarena.net/wp-content/uploads/2019/10/advisor_22.png)
 * **Sort Decks** - There are two _Sort Decks_ combo boxes: one to choose an attribute to sort decks on, and another to choose whether to sort on that attribute in ascending or descending order (or whether to just use the default for that attribute). There are currently eight attributes available for sorting.
   * Booster Cost
   * Booster Cost (Ignoring Wildcards)
@@ -100,7 +100,7 @@ At the upper-right side of the application GUI, there is a small collection of f
   * Rare Count
   * Uncommon Count
   * Common Count  
-![Filters/Refresh](https://www.dailyarena.net/wp-content/uploads/2019/10/advisor_23.png)
+![Sort Decks](https://www.dailyarena.net/wp-content/uploads/2019/10/advisor_23.png)
 * **Refresh** - There are two refresh buttons. The first one updates the player inventory information from the _Arena_ real-time log file, then re-computes and re-loads the results. The second one (with the exclamation point) re-loads card database and deck archetype information from the server, then updates the player inventory information from the _Arena_ real-time log file, then re-computes and re-loads the results (it basically simulates exiting and re-running the application).
 
 ## Localization
