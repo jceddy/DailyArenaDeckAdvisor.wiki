@@ -53,11 +53,11 @@ On the deck tabs, decks that you already own all of the cards for will show up a
 
 As of Version 1.0.5.6, there are also headings that explain what each section of the deck tab strip is that show up as long as you are using the Default sort options.
 
-![Tab Headings](https://www.dailyarena.net/wp-content/uploads/2019/09/userdoc_05.png)
+![Tab Headings](https://www.dailyarena.net/wp-content/uploads/2019/11/advisor_25.png)
 
 Clicking on a deck name link in the **Meta Report**, or clicking on a deck name tab on the left side of the application, will open up the **Deck Details** view for the selected deck.
 
-![Deck Details](https://www.dailyarena.net/wp-content/uploads/2019/11/advisor_25.png)
+![Deck Details](https://www.dailyarena.net/wp-content/uploads/2019/09/userdoc_05.png)
 
 Here are the sections shown in the **Deck Details** view:
 
