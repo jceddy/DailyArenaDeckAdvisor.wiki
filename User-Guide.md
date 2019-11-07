@@ -129,6 +129,16 @@ In order to keep track of my target deck while playing with an "unfinished" vers
 
 ![Suggested Replacements](https://www.dailyarena.net/wp-content/uploads/2019/11/advisor_27.png)
 
+I can then click the "Export w/Replacements" button to get a version of the deck with those suggested replacements on my clipboard and import that deck into _Arena_ to play with and continue building my collection.
+
+Now assume I've played for a while and opened a Throne of Eldraine booster containing a copy of Overwhelmed Apprentice, a Vantress Gargoyle, and a Didn't Say Please (lucky!). I got a Shimmer of Possibility as an _Individual Card Reward_, and I've also opened a Guilds of Ravnica pack (it was a Mastery reward) that contained a Sinister Sabotage and a Wall of Mist, also my Rare Wildcard track just filled up, so I have an additional Rare Wildcard at my disposal (_Nice!_).
+
+After browsing to my collection in _Arena_ again (to update the log) and opening (or refreshing) **Daily Arena Deck Advisor**, I can see that the progress on my Mill deck has been updated, and the Suggested Replacements have changed slightly, reflecting better replacement choices I have from my newly-expanded card pool.
+
+![Updated Progress](https://www.dailyarena.net/wp-content/uploads/2019/11/advisor_28.png)
+
+I can now "Export w/Replacements" again, and import my updated deck, or just manually make the updates, and then keep working this way until I can finish the deck off using Wildcards, making incremental steps toward my target as I go.
+
 # Troubleshooting
 
 ## Log Files
