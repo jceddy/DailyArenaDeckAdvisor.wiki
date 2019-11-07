@@ -51,9 +51,13 @@ The main display shows a list of tabs on the left side with deck names in them. 
 
 On the deck tabs, decks that you already own all of the cards for will show up as **_italic bold green_**, and decks that you could craft simply by spending wildcards will show up as **bold blue**. Decks that you have imported into Arena but are missing cards for show up highlighted in yellow.
 
+As of Version 1.0.5.6, there are also headings that explain what each section of the deck tab strip is that show up as long as you are using the Default sort options.
+
+![Tab Headings](https://www.dailyarena.net/wp-content/uploads/2019/09/userdoc_05.png)
+
 Clicking on a deck name link in the **Meta Report**, or clicking on a deck name tab on the left side of the application, will open up the **Deck Details** view for the selected deck.
 
-![Deck Details](https://www.dailyarena.net/wp-content/uploads/2019/09/userdoc_05.png)
+![Deck Details](https://www.dailyarena.net/wp-content/uploads/2019/11/advisor_25.png)
 
 Here are the sections shown in the **Deck Details** view:
 
