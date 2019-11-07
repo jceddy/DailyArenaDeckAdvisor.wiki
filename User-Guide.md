@@ -123,6 +123,12 @@ If your system culture is set to ru-RU, you should get the changes automatically
 
 Due to questions on Discord, I've decided to include a short tutorial here showing how to use **Daily Arena Deck Advisor** to build toward a target deck, while handling updated suggestions as the collection builds.
 
+Say I'm a "free-to-play" player that is working toward a Mono-Blue Mill deck. I don't have the cards for it right now, but I'm fine (for now) playing a Mono-Blue deck that relies less directly on Mill and substituting in cards while I work on my collection.
+
+In order to keep track of my target deck while playing with an "unfinished" version of the deck, the first thing I do is import or create the "final" or target version of the deck in _Arena_, and then fire up **Daily Arena Deck Advisor**. DADA shows the target deck in the "Player Decks" section of the deck tabs on the left side of the application, and gives me a list of Suggested Replacements for cards I don't yet own.
+
+![Suggested Replacements](https://www.dailyarena.net/wp-content/uploads/2019/11/advisor_27.png)
+
 # Troubleshooting
 
 ## Log Files
