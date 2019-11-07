@@ -113,6 +113,12 @@ If your system culture is set to ru-RU, you should get the changes automatically
 
 ![Russian Localization](https://mtgazone.com/wp-content/uploads/2019/10/mtgazone_04.png)
 
+# Tutorials
+
+## Building Toward a Target Deck
+
+Due to questions on Discord, I've decided to include a short tutorial here showing how to use **Daily Arena Deck Advisor** to build toward a target deck, while handling updated suggestions as the collection builds.
+
 # Troubleshooting
 
 ## Log Files
