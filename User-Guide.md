@@ -105,6 +105,8 @@ At the upper-right side of the application GUI, there is a small collection of f
   * Uncommon Count
   * Common Count  
 ![Sort Decks](https://www.dailyarena.net/wp-content/uploads/2019/10/advisor_23.png)
+* **Card Name Text** - Just to the right of the "Filters" button, there is a text box to filter on card names. Putting text in this field will make it so you only see decks that contain a card with a name that contains that text (not case-sensitive). This field also supports regular expressions: If the entered text starts and ends with "/", the text between the forward slashes will be treated as a regular expression, and you will see decks that contain a card with a name that matches it.
+![Card Name Filter](https://mtgazone.com/wp-content/uploads/2019/11/advisor_29.png)
 * **Refresh** - There are two refresh buttons. The first one updates the player inventory information from the _Arena_ real-time log file, then re-computes and re-loads the results. The second one (with the exclamation point) re-loads card database and deck archetype information from the server, then updates the player inventory information from the _Arena_ real-time log file, then re-computes and re-loads the results (it basically simulates exiting and re-running the application).
 
 ## Localization
