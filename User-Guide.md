@@ -90,6 +90,8 @@ At the upper-right side of the application GUI, there is a small collection of f
   * Hide decks I don’t have wildcards to complete
   * Hide decks I don’t have cards to complete
   * Hide decks with incomplete replacement suggestions
+  * Hide decks with Score lower than **_Score_**
+  * Hide decks with fewer than **_N_** games recorded
   * Hide decks with more than **_N_ Mythic Rare** cards
   * Hide decks with more than **_N_ Rare** cards
   * Hide decks with more than **_N_ Uncommon** cards
@@ -99,6 +101,7 @@ At the upper-right side of the application GUI, there is a small collection of f
   * Booster Cost
   * Booster Cost (Ignoring Wildcards)
   * Booster Cost (Ignoring Collection)
+  * Deck Score
   * Win/Loss Record
   * Mythic Rare Count
   * Rare Count
